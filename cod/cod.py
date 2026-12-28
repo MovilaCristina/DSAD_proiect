@@ -7,7 +7,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.cross_decomposition import CCA
 
-df = pd.read_csv('Proiect/data/uaScoresDataFrame.csv')
+df = pd.read_csv('data/uaScoresDataFrame.csv')
 # print(df.head())
 
 print("Numar observatii:", df.shape[0])
