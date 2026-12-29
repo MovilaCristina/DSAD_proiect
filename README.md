@@ -10,7 +10,7 @@ CCA a fost utilizat pentru a verifica existența unei relații liniare între pr
 
 Sursa: [City Quality of Life Dataset](https://www.kaggle.com/datasets/orhankaramancode/city-quality-of-life-dataset/data)
 
-266 de orașe, 3 variabile descriptive (nume, țară, continent) și 17 scoruri numerice pe scara 0–10 (housing, cost of living, startups, venture capital, travel connectivity, commute, business freedom, safety, healthcare, education, environmental quality, economy, taxation and internet access).
+266 de orașe, 3 variabile descriptive (nume, țară, continent) și 17 scoruri numerice pe scara 0–10 (housing, cost of living, startups, venture capital, travel connectivity, commute, business freedom, safety, healthcare, education, environmental quality, economy, taxation, internet access, leisure & culture, tolerance, outdoors).
 
 Semnificația scorurilor: un scor mare înseamnă o situație mai bună.
 
@@ -18,7 +18,7 @@ Semnificația scorurilor: un scor mare înseamnă o situație mai bună.
 
 Nu există valori lipsă explicite și nici rânduri duplicate.
 
-Zerourile din Veture Capital, Startups și Education sunt păstrate, deoarece lipsa VC local este o informație reală și frecventă, Education poate reflecta lipsa universităților de top și există orașe fără activitate startup raportată.
+Zerourile din Venture Capital, Startups și Education sunt păstrate, deoarece lipsa VC local este o informație reală și frecventă, Education poate reflecta lipsa universităților de top și există orașe fără activitate startup raportată.
 
 Zerourile din Cost of Living(18), Commute(11), Economy(3), Business Freedom(2), Leisure & Culture(2), Housing(1) și Healthcare(1) sunt tratate ca lipsă, deoarece se observă salturi mari între 0 și prima valoare pozitivă (la Healthcare următorul scor min. este 2.86). Zerourile sunt înlocuite cu mediana, ea fiind robustă la valori extreme (outlieri) și nu deplasează media sau variația atât de agresiv precum o valoare artificială de 0. Sunt afectate 22 de orașe.
 
@@ -52,7 +52,7 @@ Taxation este eliminat, deoarece are KMO sub 0,5 (0.35113).
 
 <img width="500" height="165" alt="RezumatACP" src="https://github.com/user-attachments/assets/ce1b4f68-ed97-4fa7-b3b1-3c816e8ab480" />
 
-Deși conform criteriului Kaiser se rețin 4 componente princiipale (cumulat 69.74% ~ 70%), vizualizarea grafică este realizată în planul PC1-PC2 (50.7%), întrucât acestea sunt componente cu cea mai mare putere explicativă și permit reprezentarea bidimensională a datelor. 
+Deși conform criteriului Kaiser se rețin 4 componente principale (cumulat 69.74% ~ 70%), vizualizarea grafică este realizată în planul PC1-PC2 (50.7%), întrucât acestea sunt componente cu cea mai mare putere explicativă și permit reprezentarea bidimensională a datelor. 
 
 <img width="700" height="341" alt="ScreePlot_VarExplicat" src="https://github.com/user-attachments/assets/bb9fdaba-c3c1-4767-849e-afcef380edde" />
 
@@ -88,7 +88,7 @@ Setul Y (calitatea vieții, social, mediu): Safety, Healthcare, Education, Envir
 
 Testul Wilks' Lambda demonstrează existența unei legături puternice între cele 2 seturi de variabile (Λ = 0.0415). Prima pereche canonică are cea mai puternică legătură: r = 0.894, deci U1 și V1 au în comun 79.9% din varianță.
 
-Perechile CC1-CC6 au toate p < 0.05, ceea ce presupune că legătura dintre cele 2 seturi nu este unidimensională, ci se menifestă pe mai multe axe independente.
+Perechile CC1-CC6 au toate p < 0.05, ceea ce presupune că legătura dintre cele 2 seturi nu este unidimensională, ci se manifestă pe mai multe axe independente.
 
 <img width="712" height="387" alt="CorCanon" src="https://github.com/user-attachments/assets/94d39c35-e445-4d60-8da4-cc414292f914" />
 
@@ -110,7 +110,7 @@ CC3 (U3-V3):  orașele cu economii foarte puternice nu sunt și cele mai bine co
 
 <img width="690" height="450" alt="PrimaPerecheCanon" src="https://github.com/user-attachments/assets/e3b669bd-c100-4ebc-932e-578e7b2f80b0" />
 
-Observăm că orașele se aliniază strâns în jurul dreptei de regresii, iar banda îngustă de încredere confirmă stabilitatea relației.
+Observăm că orașele se aliniază strâns în jurul dreptei de regresie, iar banda îngustă de încredere confirmă stabilitatea relației.
 
 **Concluzii**
 
