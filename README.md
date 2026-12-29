@@ -36,8 +36,6 @@ Păstrăm toate datele, deoarece outlierii sunt, de fapt, hub-uri economice.
 
 <img width="600" height="508" alt="MatriceaDeCorelatii" src="https://github.com/user-attachments/assets/364ffef2-df9f-4aaa-bcbd-92a3a3ab4271" />
 
-.
-
 <img width="400" height="194" alt="CeleMaiPuterniceCorelatii" src="https://github.com/user-attachments/assets/1f3a7773-e78a-4ebd-8d59-37e8d2a1136a" />
 
 **6. ACP. Teste: Bartlett, KMO**
@@ -88,7 +86,7 @@ Setul Y (calitatea vieții, social, mediu): Safety, Healthcare, Education, Envir
 
 <img width="610" height="200" alt="WilksLambda" src="https://github.com/user-attachments/assets/f88c0670-0f0f-4a8c-bb19-29f3daa15d82" />
 
-Testul Wilks' Lambda demonstrează existența unei legături puternice între cele 2 seturi de variabile. Pentru prima pereche canonică rezultatul de 0.041487 arată că 95.85% din variația comună se explică prin dependența setului X (profilul economic) și setului Y (calitatea vieții).
+Testul Wilks' Lambda demonstrează existența unei legături puternice între cele 2 seturi de variabile (Λ = 0.0415). Prima pereche canonică are cea mai puternică legătură: r = 0.894, deci U1 și V1 au în comun 79.9% din varianță.
 
 Perechile CC1-CC6 au toate p < 0.05, ceea ce presupune că legătura dintre cele 2 seturi nu este unidimensională, ci se menifestă pe mai multe axe independente.
 
@@ -106,7 +104,7 @@ CC1 (U1-V1): surprinde o relație puternică între prosperitatea economică și
 
 CC2 (U2-V2): orașele cu startup-uri și capital de risc oferă o viață culturală și de agrement bogată, dar tind să înregistreze scoruri mai scăzute la percepția de siguranță, toleranță și sistem medical comparativ cu orașele mai liniștite. Redundanța: CC2 explică 10.37% din varianța lui X și 6.94% din cea a lui Y.
 
-CC3 (U3-V3):  orașele cu economii foarte puternice nu sunt automat și cele mai bine conectate la nivel de transport sau cele mai bogate în opțiuni culturale. Contribuția sa la redundanță este mai modestă (2.84% pentru X și 6.31% pentru Y).
+CC3 (U3-V3):  orașele cu economii foarte puternice nu sunt și cele mai bine conectate la nivel de transport sau cele mai bogate în opțiuni culturale. Contribuția sa la redundanță este mai modestă (2.84% pentru X și 6.31% pentru Y).
 
 **13. Grafic prima pereche canonică cu dreapta de regresie**
 
